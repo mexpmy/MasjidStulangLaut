@@ -1,0 +1,45 @@
+2026-04-05T23:35:57Z INF Starting tunnel tunnelID=2de7b10c-800b-434b-9d15-74cdbdaebf9a
+2026-04-05T23:35:57Z INF Version 2026.3.0 (Checksum 4a9e50e6d6d798e90fcd01933151a90bf7edd99a0a55c28ad18f2e16263a5c30)
+2026-04-05T23:35:57Z INF GOOS: linux, GOVersion: go1.24.13, GoArch: amd64
+2026-04-05T23:35:57Z INF Settings: map[config:tunnel-config.yml cred-file:/home/mexp/.cloudflared/2de7b10c-800b-434b-9d15-74cdbdaebf9a.json credentials-file:/home/mexp/.cloudflared/2de7b10c-800b-434b-9d15-74cdbdaebf9a.json]
+2026-04-05T23:35:57Z INF Autoupdate frequency is set autoupdateFreq=86400000
+2026-04-05T23:35:57Z INF Generated Connector ID: ba55de31-a0e8-44db-95d1-0b449fe62a26
+2026-04-05T23:35:57Z INF Initial protocol quic
+2026-04-05T23:35:57Z INF ICMP proxy will use 192.168.1.105 as source for IPv4
+2026-04-05T23:35:57Z INF ICMP proxy will use fe80::4a51:b7ff:fe54:5b73 in zone wlo1 as source for IPv6
+2026-04-05T23:35:57Z WRN The user running cloudflared process has a GID (group ID) that is not within ping_group_range. You might need to add that user to a group within that range, or instead update the range to encompass a group the user is already in by modifying /proc/sys/net/ipv4/ping_group_range. Otherwise cloudflared will not be able to ping this network error="Group ID 1000 is not between ping group 1 to 0"
+2026-04-05T23:35:57Z WRN ICMP proxy feature is disabled error="cannot create ICMPv4 proxy: Group ID 1000 is not between ping group 1 to 0 nor ICMPv6 proxy: socket: permission denied"
+2026-04-05T23:35:57Z INF ICMP proxy will use 192.168.1.105 as source for IPv4
+2026-04-05T23:35:57Z INF ICMP proxy will use fe80::4a51:b7ff:fe54:5b73 in zone wlo1 as source for IPv6
+2026-04-05T23:35:57Z INF Starting metrics server on 127.0.0.1:20242/metrics
+2026-04-05T23:35:57Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=0 event=0 ip=198.41.200.33
+2026/04/05 23:35:57 failed to sufficiently increase receive buffer size (was: 208 kiB, wanted: 7168 kiB, got: 416 kiB). See https://github.com/quic-go/quic-go/wiki/UDP-Buffer-Sizes for details.
+2026-04-05T23:35:57Z INF Registered tunnel connection connIndex=0 connection=dfeff183-cf3f-48c0-a49b-e02550b1634e event=0 ip=198.41.200.33 location=sin13 protocol=quic
+2026-04-05T23:35:57Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=1 event=0 ip=198.41.192.77
+2026-04-05T23:35:58Z INF Registered tunnel connection connIndex=1 connection=5214eb3a-2921-4f19-98d9-cee1718653aa event=0 ip=198.41.192.77 location=sin20 protocol=quic
+2026-04-05T23:35:58Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.200.63
+2026-04-05T23:35:59Z INF Registered tunnel connection connIndex=2 connection=e8ff8c5e-8995-4562-92b4-5e931fae6c85 event=0 ip=198.41.200.63 location=sin22 protocol=quic
+2026-04-05T23:35:59Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=3 event=0 ip=198.41.192.57
+2026-04-05T23:36:00Z INF Registered tunnel connection connIndex=3 connection=cf1127ef-2910-4815-8130-a08381e02bcd event=0 ip=198.41.192.57 location=sin16 protocol=quic
+2026-04-06T00:09:20Z INF Initiating graceful shutdown due to signal terminated ...
+2026-04-06T00:09:20Z ERR failed to run the datagram handler error="context canceled" connIndex=2 event=0 ip=198.41.200.63
+2026-04-06T00:09:20Z ERR failed to serve tunnel connection error="accept stream listener encountered a failure while serving" connIndex=2 event=0 ip=198.41.200.63
+2026-04-06T00:09:20Z ERR Serve tunnel error error="accept stream listener encountered a failure while serving" connIndex=2 event=0 ip=198.41.200.63
+2026-04-06T00:09:20Z INF Retrying connection in up to 1s connIndex=2 event=0 ip=198.41.200.63
+2026-04-06T00:09:20Z ERR Connection terminated connIndex=2
+2026-04-06T00:09:20Z INF Unregistered tunnel connection connIndex=1 event=0 ip=198.41.192.77
+2026-04-06T00:09:20Z INF Unregistered tunnel connection connIndex=3 event=0 ip=198.41.192.57
+2026-04-06T00:09:21Z INF Unregistered tunnel connection connIndex=0 event=0 ip=198.41.200.33
+2026-04-06T00:09:45Z ERR failed to run the datagram handler error="Application error 0x0 (remote)" connIndex=0 event=0 ip=198.41.200.33
+2026-04-06T00:09:45Z ERR failed to serve tunnel connection error="accept stream listener encountered a failure while serving" connIndex=0 event=0 ip=198.41.200.33
+2026-04-06T00:09:45Z ERR Serve tunnel error error="accept stream listener encountered a failure while serving" connIndex=0 event=0 ip=198.41.200.33
+2026-04-06T00:09:45Z INF Retrying connection in up to 1s connIndex=0 event=0 ip=198.41.200.33
+2026-04-06T00:09:45Z ERR Connection terminated connIndex=0
+2026-04-06T00:09:50Z ERR failed to run the datagram handler error="context canceled" connIndex=3 event=0 ip=198.41.192.57
+2026-04-06T00:09:50Z ERR failed to run the datagram handler error="context canceled" connIndex=1 event=0 ip=198.41.192.77
+2026-04-06T00:09:50Z INF Metrics server stopped
+2026-04-06T00:09:50Z ERR failed to serve tunnel connection error="accept stream listener encountered a failure while serving" connIndex=3 event=0 ip=198.41.192.57
+2026-04-06T00:09:50Z ERR failed to serve tunnel connection error="control stream encountered a failure while serving" connIndex=1 event=0 ip=198.41.192.77
+2026-04-06T00:09:50Z ERR Serve tunnel error error="accept stream listener encountered a failure while serving" connIndex=3 event=0 ip=198.41.192.57
+2026-04-06T00:09:50Z ERR Serve tunnel error error="control stream encountered a failure while serving" connIndex=1 event=0 ip=198.41.192.77
+2026-04-06T00:09:50Z INF Tunnel server stopped

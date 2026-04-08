@@ -1,0 +1,7 @@
+tunnel: 2de7b10c-800b-434b-9d15-74cdbdaebf9a
+credentials-file: /home/mexp/.cloudflared/2de7b10c-800b-434b-9d15-74cdbdaebf9a.json
+
+ingress:
+  - hostname: masjidsristulang.mymexp.com
+    service: http://localhost:5173
+  - service: http_status:404
