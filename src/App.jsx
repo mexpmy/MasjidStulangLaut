@@ -134,43 +134,43 @@ const App = () => {
   }
 
   return (
-    <div id="app-root" className="min-h-screen w-full bg-[#01040f] text-white font-sans select-none p-6 md:p-8 lg:p-10">
-      
-      <div className="min-h-[calc(100vh-5rem)] grid grid-rows-[auto_1fr_auto] gap-6 md:gap-8 lg:gap-10">
+    <div id="app-root" className="h-screen w-full bg-[#01040f] text-white font-sans select-none overflow-hidden flex items-center justify-center">
+      <div className="h-full w-full max-w-[1920px] p-6 md:p-8 lg:p-10 2xl:p-12 flex flex-col">
+      <div className="h-full min-h-0 grid grid-rows-[auto_1fr_auto] gap-6 md:gap-8 lg:gap-10 2xl:gap-12">
         
         {/* ROW 1: HEADER */}
-        <header className="flex flex-col lg:flex-row gap-[1.4vw] min-h-0">
-          <div className="flex-1 glass-panel flex items-center gap-[2vw] px-[2.8vw] rounded-[2vw]">
-            <div className="h-[6.2vw] w-[6.2vw] bg-teal-500 rounded-[1.6vw] flex items-center justify-center shadow-xl shadow-teal-500/30 shrink-0 border border-white/20">
-              <Moon className="h-[3.6vw] w-[3.6vw] text-white fill-current" />
+        <header className="flex flex-col lg:flex-row gap-[1.4vw] lg:gap-[1.2vw] 2xl:gap-[1rem] min-h-0">
+          <div className="flex-1 glass-panel flex items-center gap-[2vw] lg:gap-[1.6vw] 2xl:gap-[1.2rem] px-[2.8vw] lg:px-[2vw] 2xl:px-[1.5rem] rounded-[2vw] lg:rounded-[1.4vw] 2xl:rounded-lg">
+            <div className="h-[6.2vw] lg:h-[5vw] 2xl:h-[80px] w-[6.2vw] lg:w-[5vw] 2xl:w-[80px] bg-teal-500 rounded-[1.6vw] lg:rounded-[1vw] 2xl:rounded-md flex items-center justify-center shadow-xl shadow-teal-500/30 shrink-0 border border-white/20">
+              <Moon className="h-[3.6vw] lg:h-[2.8vw] 2xl:h-[48px] w-[3.6vw] lg:w-[2.8vw] 2xl:w-[48px] text-white fill-current" />
             </div>
             <div className="min-w-0">
-              <h1 className="text-[clamp(32px,3.8vw,80px)] font-black tracking-tighter leading-none mb-1 text-white text-glow truncate uppercase">{MOSQUE_INFO.name}</h1>
-              <p className="text-teal-300 flex items-center gap-2 text-[1.6vw] font-bold tracking-wide truncate">
-                <MapPin className="h-[1.6vw] w-[1.6vw] shrink-0" /> {MOSQUE_INFO.location}
+              <h1 className="text-[clamp(32px,3.8vw,60px)] lg:text-[clamp(32px,2.6vw,50px)] 2xl:text-4xl font-black tracking-tighter leading-none mb-1 text-white text-glow truncate uppercase">{MOSQUE_INFO.name}</h1>
+              <p className="text-teal-300 flex items-center gap-2 text-[1.6vw] lg:text-[1.2vw] 2xl:text-sm font-bold tracking-wide truncate">
+                <MapPin className="h-[1.6vw] lg:h-[1.2vw] 2xl:h-4 w-[1.6vw] lg:w-[1.2vw] 2xl:w-4 shrink-0" /> {MOSQUE_INFO.location}
               </p>
             </div>
           </div>
 
-          <div className="glass-panel px-[3.4vw] flex flex-col justify-center text-right rounded-[2vw] w-full lg:min-w-[25vw]">
-            <div className="text-[5vw] font-black tracking-tighter leading-none mb-1 font-mono text-white text-glow">
+          <div className="glass-panel px-[3.4vw] lg:px-[2.2vw] 2xl:px-6 flex flex-col justify-center text-right rounded-[2vw] lg:rounded-[1.4vw] 2xl:rounded-lg w-full lg:min-w-[25vw] 2xl:min-w-min">
+            <div className="text-[5vw] lg:text-[3.2vw] 2xl:text-3xl font-black tracking-tighter leading-none mb-1 font-mono text-white text-glow">
               {currentTime.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit' })}
             </div>
-            <div className="text-[1.3vw] text-teal-300 font-black tracking-[0.1em] uppercase">
+            <div className="text-[1.3vw] lg:text-[0.9vw] 2xl:text-xs text-teal-300 font-black tracking-[0.1em] uppercase">
               {currentTime.toLocaleDateString('ms-MY', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}
-              <span className="mx-[0.8vw] text-white/20">|</span>
+              <span className="mx-[0.8vw] lg:mx-2 2xl:mx-1 text-white/20">|</span>
               <span className="text-white">{hijriDate}</span>
             </div>
           </div>
         </header>
 
         {/* ROW 2: MAIN WORKSPACE */}
-        <main className="grid grid-cols-1 lg:grid-cols-[30%_70%] gap-[1.4vw] min-h-0">
+        <main className="grid grid-cols-1 lg:grid-cols-[30%_70%] gap-[1.4vw] lg:gap-[1.2vw] 2xl:gap-4 min-h-0">
           {/* SIDEBAR */}
-          <section className="glass-panel rounded-[2vw] p-[2.5vw] flex flex-col min-h-0 relative overflow-hidden">
-            <div className="flex items-center justify-between mb-[2vw] border-b border-white/10 pb-[1.4vw] shrink-0">
-              <h2 className="text-[1.6vw] font-black text-teal-300 tracking-[0.2em] uppercase flex items-center gap-[0.8vw]">
-                <Bell className="h-[2vw] w-[2vw] text-teal-400" /> Makluman
+          <section className="glass-panel rounded-[2vw] lg:rounded-[1.4vw] 2xl:rounded-lg p-[2.5vw] lg:p-[2vw] 2xl:p-6 flex flex-col min-h-0 relative overflow-hidden">
+            <div className="flex items-center justify-between mb-[2vw] lg:mb-[1.6vw] 2xl:mb-4 border-b border-white/10 pb-[1.4vw] lg:pb-[1vw] 2xl:pb-3 shrink-0">
+              <h2 className="text-[1.4vw] lg:text-[1vw] 2xl:text-base font-black text-teal-300 tracking-[0.18em] uppercase flex items-center gap-[0.75vw] lg:gap-2 2xl:gap-1">
+                <Bell className="h-[1.8vw] lg:h-[1.3vw] 2xl:h-5 w-[1.8vw] lg:w-[1.3vw] 2xl:w-5 text-teal-400" /> Makluman
               </h2>
               <div className="flex gap-2">
                 {[...Array(1 + MOSQUE_INFO.announcements.length)].map((_, i) => (
@@ -182,26 +182,26 @@ const App = () => {
             <div className="flex-1 flex flex-col justify-center min-h-0">
               {annIndex === 0 ? (
                 <div className="animate-in fade-in zoom-in duration-700">
-                  <span className="text-teal-400 font-black uppercase tracking-[0.4em] text-[1.1vw] mb-[1.4vw] block opacity-80 text-center">Kutipan Mingguan</span>
-                  <div className="text-[clamp(40px,5.3vw,120px)] font-black mb-[1.9vw] tracking-tighter leading-none text-white text-glow text-center">
+                  <span className="text-teal-400 font-black uppercase tracking-[0.35em] text-[0.95vw] lg:text-[0.75vw] 2xl:text-xs mb-[1.2vw] lg:mb-3 2xl:mb-2 block opacity-80 text-center">Kutipan Mingguan</span>
+                  <div className="text-[clamp(36px,4.6vw,100px)] lg:text-[clamp(32px,2.8vw,60px)] 2xl:text-5xl font-black mb-[1.6vw] lg:mb-3 2xl:mb-4 tracking-tighter leading-none text-white text-glow text-center">
                     RM {MOSQUE_INFO.weeklyDonation.toLocaleString(undefined, { minimumFractionDigits: 2 })}
                   </div>
-                  <div className="w-full bg-white/5 h-[2vw] rounded-full overflow-hidden mb-[1.4vw] border border-white/10 p-1 shrink-0">
+                  <div className="w-full bg-white/5 h-[1.75vw] lg:h-[1.3vw] 2xl:h-4 rounded-full overflow-hidden mb-[1.4vw] lg:mb-3 2xl:mb-3 border border-white/10 p-1 shrink-0">
                     <div 
                       className="h-full bg-gradient-to-r from-teal-400 via-emerald-400 to-teal-500 animate-glow rounded-full" 
                       style={{ width: `${Math.min(100, (MOSQUE_INFO.weeklyDonation / MOSQUE_INFO.donationTarget) * 100)}%` }}
                     />
                   </div>
-                  <div className="flex justify-between text-[1.1vw] font-bold text-white/40 uppercase tracking-[0.1em]">
+                  <div className="flex justify-between text-[1.1vw] lg:text-[0.85vw] 2xl:text-sm font-bold text-white/40 uppercase tracking-[0.1em]">
                     <span>Sasaran: RM {MOSQUE_INFO.donationTarget.toLocaleString()}</span>
                     <span className="text-teal-300 font-black">{Math.round((MOSQUE_INFO.weeklyDonation / MOSQUE_INFO.donationTarget) * 100)}%</span>
                   </div>
                 </div>
               ) : (
-                <div key={annIndex} className="animate-in slide-in-from-right-8 fade-in duration-700 bg-white/[0.08] p-[2.5vw] rounded-[1.6vw] border border-white/15 h-full flex flex-col justify-center">
-                   <h4 className="text-teal-300 font-bold text-[2.2vw] mb-[1.2vw] uppercase tracking-tight text-glow line-clamp-2">{MOSQUE_INFO.announcements[annIndex-1].title}</h4>
-                   <p className="text-white/95 text-[1.6vw] leading-relaxed italic mb-[1.8vw] font-bold overflow-hidden line-clamp-4">"{MOSQUE_INFO.announcements[annIndex-1].desc}"</p>
-                   <div className="inline-block bg-teal-500/30 text-white border border-teal-400/40 px-[2vw] py-[0.8vw] rounded-[1.1vw] text-[1.1vw] font-black tracking-[0.2em] uppercase self-start">
+                <div key={annIndex} className="animate-in slide-in-from-right-8 fade-in duration-700 bg-white/[0.08] p-[2.2vw] lg:p-[1.6vw] 2xl:p-5 rounded-[1.6vw] lg:rounded-[1vw] 2xl:rounded-md border border-white/15 h-full flex flex-col justify-center">
+                   <h4 className="text-teal-300 font-bold text-[1.8vw] lg:text-[1.2vw] 2xl:text-xl mb-[1vw] lg:mb-2 2xl:mb-2 uppercase tracking-tight text-glow line-clamp-2">{MOSQUE_INFO.announcements[annIndex-1].title}</h4>
+                   <p className="text-white/95 text-[1.35vw] lg:text-[0.95vw] 2xl:text-sm leading-relaxed italic mb-[1.4vw] lg:mb-2 2xl:mb-3 font-bold overflow-hidden line-clamp-4">"{MOSQUE_INFO.announcements[annIndex-1].desc}"</p>
+                   <div className="inline-block bg-teal-500/30 text-white border border-teal-400/40 px-[1.8vw] lg:px-[1.2vw] 2xl:px-4 py-[0.7vw] lg:py-1 2xl:py-1.5 rounded-[1vw] lg:rounded-md 2xl:rounded-sm text-[1vw] lg:text-[0.8vw] 2xl:text-xs font-black tracking-[0.18em] uppercase self-start">
                      {MOSQUE_INFO.announcements[annIndex-1].time}
                    </div>
                 </div>
@@ -210,7 +210,7 @@ const App = () => {
           </section>
 
           {/* SPIRITUAL CONTENT */}
-          <section className="glass-panel rounded-[2vw] relative overflow-hidden flex flex-col items-center justify-center text-center p-[4.5vw]">
+          <section className="glass-panel rounded-[2vw] lg:rounded-[1.4vw] 2xl:rounded-lg relative overflow-hidden flex flex-col items-center justify-center text-center p-[4.5vw] lg:p-[3vw] 2xl:p-8">
              <div className="absolute inset-0 z-0">
                <img 
                  key={contentIndex}
@@ -223,16 +223,16 @@ const App = () => {
              </div>
              
              <div key={contentIndex} className="animate-in fade-in duration-1000 max-w-[95%] relative z-30 flex flex-col justify-center items-center h-full gap-0">
-                <div className="text-[clamp(32px,4.2vw,90px)] mb-[0.8vw] font-serif text-white leading-normal drop-shadow-[0_8px_16px_rgba(0,0,0,0.9)] arabic-font text-center" dir="rtl">
+                <div className="text-[clamp(32px,4.2vw,90px)] lg:text-[clamp(28px,2.8vw,60px)] 2xl:text-4xl mb-[0.8vw] lg:mb-2 2xl:mb-3 font-serif text-white leading-normal drop-shadow-[0_8px_16px_rgba(0,0,0,0.9)] arabic-font text-center" dir="rtl">
                   {SPIRITUAL_CONTENT[contentIndex].arabic}
                 </div>
-                <div className="relative mb-[0.8vw]">
+                <div className="relative mb-[0.8vw] lg:mb-2 2xl:mb-3">
                   <div className="absolute -inset-10 bg-teal-500/10 blur-[100px] rounded-full"></div>
-                  <p className="text-[clamp(18px,2.2vw,44px)] text-white italic font-bold leading-tight relative z-10 drop-shadow-[0_4px_8px_rgba(0,0,0,1)] text-glow max-w-6xl text-center">
+                  <p className="text-[clamp(18px,2.2vw,44px)] lg:text-[clamp(16px,1.5vw,32px)] 2xl:text-lg text-white italic font-bold leading-tight relative z-10 drop-shadow-[0_4px_8px_rgba(0,0,0,1)] text-glow max-w-6xl text-center">
                     "{SPIRITUAL_CONTENT[contentIndex].translation}"
                   </p>
                 </div>
-                <div className="text-[1.2vw] font-black text-teal-400 tracking-[1em] uppercase drop-shadow-xl mt-[1.5vw] pt-[1vw]">
+                <div className="text-[1.2vw] lg:text-[0.85vw] 2xl:text-xs font-black text-teal-400 tracking-[1em] uppercase drop-shadow-xl mt-[1.5vw] lg:mt-3 2xl:mt-2 pt-[1vw] lg:pt-2 2xl:pt-1.5">
                   — {SPIRITUAL_CONTENT[contentIndex].ref} —
                 </div>
              </div>
@@ -240,16 +240,16 @@ const App = () => {
         </main>
 
         {/* ROW 3: PRAYER BAR */}
-        <section className="glass-panel p-[1.1vw] rounded-[2vw] shadow-2xl overflow-hidden">
-          <div className="flex flex-wrap justify-between items-stretch gap-[1.4vw] h-full overflow-x-auto">
+        <section className="glass-panel p-[0.85vw] lg:p-[0.65vw] 2xl:p-2 rounded-[2vw] lg:rounded-[1.4vw] 2xl:rounded-lg shadow-2xl overflow-hidden">
+          <div className="flex flex-wrap justify-center items-stretch gap-[0.75vw] lg:gap-[0.55vw] 2xl:gap-2 h-full overflow-hidden">
             {prayerTimes && Object.entries(prayerTimes).map(([name, time]) => {
               const isActive = nextPrayer.name === name;
               return (
-                <div key={name} className={`min-w-[8rem] flex-1 flex flex-col items-center justify-center p-[1.4vw] rounded-[1.6vw] transition-all duration-700 ${isActive ? 'active-prayer-box scale-[1.02] z-10' : 'bg-white/5 border border-white/10'}`}>
-                  <span className={`text-[1.4vw] uppercase tracking-[0.4em] font-black mb-[0.5vw] ${isActive ? 'text-white' : 'text-white/40'}`}>{name}</span>
-                  <div className="flex items-center gap-[0.8vw]">
-                    {isActive && <Bell className="h-[2.5vw] w-[2.5vw] text-white animate-pulse" />}
-                    <span className={`text-[5vw] font-black tracking-tighter leading-none ${isActive ? 'text-white text-glow' : 'text-white'}`}>{time}</span>
+                <div key={name} className={`min-w-[6rem] lg:min-w-[5rem] 2xl:min-w-20 max-w-[9.5rem] lg:max-w-[8rem] 2xl:max-w-24 flex-none flex flex-col items-center justify-center py-[0.85vw] lg:py-[0.65vw] 2xl:py-2 px-[0.95vw] lg:px-[0.7vw] 2xl:px-3 rounded-[1.1vw] lg:rounded-[0.7vw] 2xl:rounded-md transition-all duration-700 ${isActive ? 'active-prayer-box scale-[1.02] z-10' : 'bg-white/5 border border-white/10'}`}>
+                  <span className={`text-[1vw] lg:text-[0.8vw] 2xl:text-xs uppercase tracking-[0.2em] font-black mb-[0.35vw] lg:mb-1 2xl:mb-0.5 ${isActive ? 'text-white' : 'text-white/40'}`}>{name}</span>
+                  <div className="flex items-center gap-[0.35vw] lg:gap-1 2xl:gap-1 justify-center">
+                    {isActive && <Bell className="h-[1.4vw] lg:h-[1vw] 2xl:h-4 w-[1.4vw] lg:w-[1vw] 2xl:w-4 text-white animate-pulse" />}
+                    <span className={`text-[clamp(1.4rem,2.8vw,2.8rem)] lg:text-[clamp(1.2rem,2vw,2.4rem)] 2xl:text-2xl font-black tracking-tighter leading-none ${isActive ? 'text-white text-glow' : 'text-white'}`}>{time}</span>
                   </div>
                 </div>
               );
@@ -257,6 +257,7 @@ const App = () => {
           </div>
         </section>
 
+      </div>
       </div>
     </div>
   );
