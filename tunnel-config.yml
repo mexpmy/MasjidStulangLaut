@@ -3,5 +3,7 @@ credentials-file: /home/mexp/.cloudflared/2de7b10c-800b-434b-9d15-74cdbdaebf9a.j
 
 ingress:
   - hostname: masjidsristulang.mymexp.com
-    service: http://localhost:5173
+    service: http://localhost:5174
+  - hostname: masjidstulanglaut.mymexp.com
+    service: http://localhost:5174
   - service: http_status:404

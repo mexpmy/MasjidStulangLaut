@@ -3,7 +3,7 @@ module.exports = {
     {
       name: 'masjid-web',
       script: 'node_modules/.bin/serve',
-      args: 'dist -l 5173 -s',
+      args: 'dist -l 5174 -s',
       env: {
         NODE_ENV: 'production'
       }
